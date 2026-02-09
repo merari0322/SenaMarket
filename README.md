@@ -11,7 +11,7 @@ Este proyecto permite visualizar una tienda virtual sencilla donde se pueden vis
 ## Tecnologías utilizadas
 
 - Drawio
-- Figma https://www.figma.com/design/ebFG2P3cd20mWXKIkzO34R/Untitled?node-id=0-1&t=aOMgJHlXhMKF1CMF-1
+- Figma https://www.figma.com/proto/ebFG2P3cd20mWXKIkzO34R/Untitled?node-id=8-220&t=ckimGyfJpjTd2J29-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A220&show-proto-sidebar=1
 
 ---
 
